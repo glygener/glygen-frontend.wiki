@@ -1,5 +1,5 @@
 ## Version 1.2
-* Table view for 'Found Glycoproteins' section on glycan detail page
+* Changed 'Found Glycoproteins' section to a table view on glycan detail page
 
 For a detailed description of all changes see [here](Version-1.2)
 
