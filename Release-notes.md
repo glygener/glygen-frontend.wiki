@@ -1,3 +1,8 @@
+## Version 1.2
+* Table view for 'Found Glycoproteins' section on glycan detail page
+
+For a detailed description of all changes see [here](Version-1.2)
+
 ## Version 1.1
 * Added summary table for quick search results.
 * Added protein sequence highlight tool on protein detail pages.
