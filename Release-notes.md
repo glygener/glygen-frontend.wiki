@@ -10,6 +10,8 @@
 * Small bug fixes for activity tracking on the disclaimer, privacy_policy pages.
 * Minor bug fix on the index and contact page.
 * Fixed Web Service call loading issues for Internet Explorer browser.
+
+
 For a detailed description of all changes see [here](Version-1.2)
 
 ## Version 1.1
