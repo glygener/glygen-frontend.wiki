@@ -10,3 +10,4 @@ Detailed change-log of version 1.2:
 * Small bug fixes for activity tracking on the disclaimer, privacy_policy pages.
 * Minor bug fix on the index and contact page.
 * Fixed Web Service call loading issues for Internet Explorer browser.
+* A new "GlyGen Funding" section in about us page. 
