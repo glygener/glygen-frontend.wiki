@@ -11,3 +11,4 @@ Detailed change-log of version 1.2:
 * Minor bug fix on the index and contact page.
 * Fixed Web Service call loading issues for Internet Explorer browser.
 * A new "GlyGen Funding" section in about us page. 
+* The blue border around the selected question in the quick search page indicates that user came from the home page.
