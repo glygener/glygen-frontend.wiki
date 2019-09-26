@@ -1,5 +1,5 @@
 ## Version 1.4
-Detailed changelog of version 1.4 (Release date: September 6, 2019):
+Detailed changelog of version 1.4 (Release date: September 16, 2019):
 * New "Media" page displays GlyGen presentations, talks, brochures, posters, logos, and templates.
 * New "Frameworks" page acknowledgment of libraries and frameworks that used to develop GlyGen.
 * New "How to cite" page displays GlyGen publications and citations.  
