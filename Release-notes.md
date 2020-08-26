@@ -1,3 +1,11 @@
+## Version 1.6
+* Migrated GlyGen into a new platform via React.js.
+* Semantic url implementation.
+* Updated text, style, look, and feel of the new GlyGen portal.
+* Added Composition, Structure Browser, Data, API, and Sparql cards to homepage.
+
+  For a detailed description of all changes see [here](Version-1.6)
+
 ## Version 1.5
 * Isoform Alignment.
 * Homolog Alignment.
