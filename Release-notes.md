@@ -1,5 +1,4 @@
 ## Version 1.8
-Detailed changelog of version 1.8 (Release date: March 15th, 2021
 
 * GlyGen Mapper (ID mapping).
 * Supersearch.
@@ -15,7 +14,6 @@ Detailed changelog of version 1.8 (Release date: March 15th, 2021
   For a detailed description of all changes see [here](Version-1.8)
 
 ## Version 1.7
-Detailed changelog of version 1.7 (Release date: October 30th, 2020):
 
 * PTM annotations table in protein details.
 * List of synthesized Glycans to Enzymes (Proteins) table.
@@ -49,7 +47,6 @@ Detailed changelog of version 1.7 (Release date: October 30th, 2020):
 * Multi-select option for amino acids on advanced glycoprotein search.
 * Multi-select option for organisms on advanced glycan search.
 * Integrate subsumption browser.
-
 
   For a detailed description of all changes see [here](Version-1.5)
 
