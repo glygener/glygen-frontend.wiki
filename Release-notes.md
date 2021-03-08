@@ -1,3 +1,35 @@
+## Version 1.8
+Detailed changelog of version 1.8 (Release date: March 15th, 2021
+
+* GlyGen Mapper (ID mapping).
+* Supersearch.
+* Cell line and tissue data.
+* Tracking of IDs (merged, renamed, deleted).
+* Scoring of search results.
+* Pro integration.
+* Site-specific search page.
+* Sand Box tool.
+* Composition search templates.
+* Bug fixing.
+
+  For a detailed description of all changes see [here](Version-1.8)
+
+## Version 1.7
+Detailed changelog of version 1.7 (Release date: October 30th, 2020):
+
+* PTM annotations table in protein details.
+* List of synthesized Glycans to Enzymes (Proteins) table.
+* List of motifs page.
+* Gene and protein names.
+* Subsumption option for species search on Glycan advanced search page.		
+* Subsumption option for glycan ID search on Glycan advanced search page.	
+* Binding Protein search on Glycan advanced search page.	
+* Glycan Binding Protein section on Glycan details page.
+* Covalently Attached Glycan search on Protein advanced search page.	
+* Bound Glycan search on Protein advanced search page. 
+
+  For a detailed description of all changes see [here](Version-1.7)
+
 ## Version 1.6
 * Migrated GlyGen into a new platform via React.js.
 * Semantic url implementation.
