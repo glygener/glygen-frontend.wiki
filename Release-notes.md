@@ -1,3 +1,41 @@
+## Version 1.10
+Detailed changelog for version 1.10 (Release date: October 16th, 2021)
+
+* Support of composition strings in simple and global search.
+* Batch search feedback.
+* Glycan List export into Byonic format.
+* Sorting option for publications.
+* Dropdown for Glycan ID namespace in search.
+* Search result explanation function (Hit score tooltip).
+* Glycosylation abundance data.
+* URL passed searches.
+* Glycan category on global search result for proteins.
+* Add tolerance to the site search.
+* Byonic sequence moved to General section.
+* New Glycowork library tool in the Resources page.
+* Updated former team members.
+* Bug fixes.
+
+ For a detailed description of all changes see [here](Version-1.10)
+
+## Version 1.9
+Detailed changelog for version 1.9 (Release date: July 12, 2021
+
+* Direct search from protein, glycan details page.
+* Protein sequence highlighter from alignment page.
+* Text search in protein sequence from protein details and alignment page.
+* Filter on protein and glycan list page.
+* Paper Specific Detail page.
+* Phosphorylation Data in Protein detail, Sequence section, and Protvista.
+* Glycation data in Protein detail, Sequence section, and Protvista.
+* Subsumption information on Glycan details page.
+* Added notes to Glycosylation, Mutagenesis, Phosphorylation, and Glycation.
+* Added new database "GPTWiki" resource and fixed links on the Resources page.
+* New presentations on the Media page.
+* Bug fixing.
+
+  For a detailed description of all changes see [here](Version-1.9)
+
 ## Version 1.8
 
 * GlyGen Mapper (ID mapping).
