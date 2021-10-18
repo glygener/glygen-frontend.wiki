@@ -19,7 +19,7 @@ Detailed changelog for version 1.10 (Release date: October 16th, 2021)
  For a detailed description of all changes see [here](Version-1.10)
 
 ## Version 1.9
-Detailed changelog for version 1.9 (Release date: July 12, 2021
+Detailed changelog for version 1.9 (Release date: July 12, 2021)
 
 * Direct search from protein, glycan details page.
 * Protein sequence highlighter from alignment page.
