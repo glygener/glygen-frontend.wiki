@@ -1,5 +1,5 @@
 ## Version 1.11
-Detailed change log for version 1.11 (Release date: December th, 2021)
+Detailed changelog for version 1.11 (Release date: December th, 2021)
 
 * Redesign of the site view page.
 * Number of proteins on motif list page.
