@@ -1,0 +1,11 @@
+Detailed change log for version 1.11 (Release date: December th, 2021)
+
+* Redesign of the site view page.
+* Number of proteins on motif list page.
+* Searching by glycosylation subtypes.
+* Additional columns in site list page.
+* Filter options for site list page.
+* Feature of the month video on home page.
+* Add score column to expression tissue table.
+* New Glycan Biosynthetic Pathways knowledge base in the Resources page.
+* Bug fixes.
