@@ -7,5 +7,6 @@ Detailed changelog for version 1.11 (Release date: December th, 2021)
 * Filter options for site list page.
 * Feature of the month video on home page.
 * Add score column to expression tissue table.
+* Subsumption table changes on glycan details page.
 * New Glycan Biosynthetic Pathways knowledge base in the Resources page.
 * Bug fixes.
