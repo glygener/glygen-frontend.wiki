@@ -1,5 +1,5 @@
 ## Version 1.11
-Detailed changelog for version 1.11 (Release date: December th, 2021)
+Detailed changelog for version 1.11 (Release date: December 17th, 2021)
 
 * Redesign of the site view page.
 * Number of proteins on the motif list page.
@@ -8,6 +8,7 @@ Detailed changelog for version 1.11 (Release date: December th, 2021)
 * Filter options for the site list page.
 * Improved hit score for glycan list, protein list, and site list pages.
 * Feature of the month video on the home page.
+* Improved help text (tooltips) for details pages.
 * Score column added to expression tissue table.
 * Subsumption table changes on the glycan details page.
 * New Glycan Biosynthetic Pathways knowledge base in the Resources page.
