@@ -5,8 +5,8 @@ Detailed changelog of version 1.12 (Release date: April th, 2022)
 * Implement structure search.
 * Implement substructure search.
 * Use GlycoGlyph in structure and substructure search.
-* Add Evidence Badges to the Publication details page.
-* Add new papers to the how to cite page.
+* Added Evidence Badges to the Publication details page.
+* Added new papers to the how to cite page.
 * Bug fixing.
 
  For a detailed description of all changes see [here](Version-1.12)
