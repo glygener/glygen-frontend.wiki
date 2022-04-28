@@ -1,4 +1,4 @@
-Detailed changelog of version 1.12 (Release date: April th, 2022)
+Detailed changelog of version 1.12 (Release date: April 12th, 2022)
 
 * Implemented BLAST.
 * Implemented structure search.
