@@ -57,6 +57,7 @@
 Due to REACT 17 migration when user clicks on the links on pages user lands in the middle of pages and not on the top of page.
 
 Related issue - Scrolling issue when changing pages #307
+https://github.com/glygener/glygen-issues/issues/307
 
 Fix implemented for details pages (in useEffect() hook),
 /src/pages/GlycanDetail.js - line 201
