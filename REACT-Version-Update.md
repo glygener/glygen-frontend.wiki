@@ -52,3 +52,20 @@
     RUN npm install react-router-sitemap@1.2.0 --silent --legacy-peer-deps
     RUN npm install react-swipeable-views@0.14.0 --silent --legacy-peer-deps
 11. Update docker nginx version.
+
+## Scrolling issue when changing pages (REACT 17 migration issue)
+Due to REACT 17 migration when user clicks on the links on pages user lands in the middle of pages and not on the top of page.
+related issue - Scrolling issue when changing pages #307
+Fix implemented for details pages (in useEffect() hook),
+/src/pages/GlycanDetail.js - line 201
+/src/pages/MotifDetail.js - line 152
+/src/pages/ProteinDetail.js - line 306
+/src/pages/PublicationDetail.js - line 113
+/src/pages/Siteview.js - line 298
+```
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+
+```
