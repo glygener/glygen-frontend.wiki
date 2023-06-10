@@ -55,7 +55,9 @@
 
 ## Scrolling issue when changing pages (REACT 17 migration issue)
 Due to REACT 17 migration when user clicks on the links on pages user lands in the middle of pages and not on the top of page.
-related issue - Scrolling issue when changing pages #307
+
+Related issue - Scrolling issue when changing pages #307
+
 Fix implemented for details pages (in useEffect() hook),
 /src/pages/GlycanDetail.js - line 201
 /src/pages/MotifDetail.js - line 152
