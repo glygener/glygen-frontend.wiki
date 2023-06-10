@@ -61,10 +61,10 @@ https://github.com/glygener/glygen-issues/issues/307
 
 Fix implemented for details pages (in useEffect() hook),
 
-/src/pages/GlycanDetail.js - line 201
-/src/pages/MotifDetail.js - line 152
-/src/pages/ProteinDetail.js - line 306
-/src/pages/PublicationDetail.js - line 113
+/src/pages/GlycanDetail.js - line 201,
+/src/pages/MotifDetail.js - line 152,
+/src/pages/ProteinDetail.js - line 306,
+/src/pages/PublicationDetail.js - line 113,
 /src/pages/Siteview.js - line 298
 
 ```
