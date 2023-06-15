@@ -16,5 +16,10 @@ Below is a code snippet for changing opacity, size of carbohydrates symbols in 3
           }
         }
       });
+```
 
+Glycan image with default opacity and size
+
+```
+![Default_G17689DH_](https://github.com/glygener/glygen-frontend/assets/13891482/67e81d4a-f1d7-41d8-a7d4-ee6b0a64fc14)
 ```
