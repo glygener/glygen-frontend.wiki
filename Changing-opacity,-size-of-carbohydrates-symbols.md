@@ -1,4 +1,4 @@
-Below is a code snippet of changing opacity, size of carbohydrates symbols in 3d glycan structures programmatically in Mol* viewer.
+Below is a code snippet for changing opacity, size of carbohydrates symbols in 3d glycan structures programmatically in Mol* viewer.
 
 ```
       plugin.dataTransaction(async () => {
