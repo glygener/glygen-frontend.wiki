@@ -22,3 +22,8 @@ Glycan image with default opacity and size
 
 ![Default_G17689DH_](https://github.com/glygener/glygen-frontend/assets/13891482/e5a7f5a6-b5f6-4fdd-9db4-82d29bd7078c)
 
+Glycan image with opacity = 1 and size = 0.5
+
+![G17689DH_0 4](https://github.com/glygener/glygen-frontend/assets/13891482/ea0fab04-1c72-4dd1-b371-b2badfef2f43)
+
+
